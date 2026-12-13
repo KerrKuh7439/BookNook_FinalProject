@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ivory"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Application Title -->
+
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_title"
+            android:textColor="@color/deep_teal"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/light_sage" />
+
+        <TextView
+            android:id="@+id/txtAddBook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/txt_add_book"
+            android:textColor="@color/muted_text"
+            android:textSize="16sp" />
+
+        <!-- Book Title -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/txt_book_title"
+            android:textColor="@color/deep_teal"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/txtBookTitle"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/book_card"
+            android:hint="@string/hint_book_title"
+            android:inputType="textCapWords"
+            android:padding="14dp"
+            android:textColor="@color/deep_teal"
+            android:textColorHint="@color/muted_text"
+            android:textSize="16sp" />
+
+        <!-- Author -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/txt_author"
+            android:textColor="@color/deep_teal"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/txtAuthor"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/book_card"
+            android:hint="@string/hint_author"
+            android:inputType="textCapWords"
+            android:padding="14dp"
+            android:textColor="@color/deep_teal"
+            android:textColorHint="@color/muted_text"
+            android:textSize="16sp" />
+
+        <!-- Total Pages -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/txt_total_pages"
+            android:textColor="@color/deep_teal"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/numTotalPages"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/book_card"
+            android:hint="@string/hint_total_pages"
+            android:inputType="number"
+            android:padding="14dp"
+            android:textColor="@color/deep_teal"
+            android:textColorHint="@color/muted_text"
+            android:textSize="16sp" />
+
+        <!-- Reading Status -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/txt_status"
+            android:textColor="@color/deep_teal"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/book_card"
+            android:orientation="vertical">
+
+            <Spinner
+                android:id="@+id/selStatus"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:backgroundTint="@color/dark_sage"
+                android:entries="@array/reading_status"
+                android:theme="@style/ThemeOverlay.AppCompat.Light"
+                android:padding="12dp" />
+
+        </LinearLayout>
+
+        <!-- Required Fields -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/txt_required"
+            android:textColor="@color/muted_text"
+            android:textSize="13sp" />
+
+        <!-- Save Book Button -->
+
+        <Button
+            android:id="@+id/btnSaveBook"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/dark_sage"
+            android:text="@string/btn_save_book"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textAllCaps="false" />
+
+        <!-- Cancel Button -->
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/light_sage"
+            android:text="@string/btn_cancel"
+            android:textColor="@color/deep_teal"
+            android:textSize="16sp"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+
+</ScrollView>

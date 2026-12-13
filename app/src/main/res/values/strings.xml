@@ -1,0 +1,74 @@
+<resources>
+    <string name="txt_filter_label">Filter by reading status</string>
+
+    <string name="app_name">BookNook</string>
+    <string name="txt_title">BookNook</string>
+    <string name="txt_subtitle">Your personal bookshelf</string>
+    <string name="txt_my_books">MY BOOKS</string>
+    <string name="btn_add_book">+ Add Book</string>
+
+    <!-- Add Book Activity -->
+    <string name="txt_add_book">Add a book to your shelf</string>
+    <string name="txt_book_title">Book title *</string>
+    <string name="hint_book_title">Enter book title</string>
+    <string name="txt_author">Author *</string>
+    <string name="hint_author">Enter author</string>
+    <string name="txt_total_pages">Total pages</string>
+    <string name="hint_total_pages">e.g., 320</string>
+    <string name="txt_status">Reading status</string>
+    <string name="txt_required">* Required fields</string>
+    <string name="btn_save_book">Save Book</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Book Details Activity -->
+    <string name="btn_back">Back to bookshelf</string>
+    <string name="txt_progress">READING PROGRESS</string>
+    <string name="txt_rating">Rating: Not rated</string>
+    <string name="btn_update">Update Progress</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- Update Progress Activity -->
+    <string name="txt_update_progress">Update your reading activity</string>
+    <string name="txt_current_page">Current page</string>
+    <string name="hint_current_page">Enter current page</string>
+    <string name="txt_rate_book">Rate Book (Optional)</string>
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="txt_page_rule">Pages must be between 0 and the total pages.</string>
+
+    <!-- Sample Book Information -->
+    <string name="sample_title">The Midnight Library</string>
+    <string name="sample_author">Matt Haig</string>
+    <string name="sample_status">Currently Reading</string>
+    <string name="sample_progress">120 of 304 pages • 39%</string>
+    <string name="sample_total_pages">Total pages: 304</string>
+    <string name="book_image">Book cover image</string>
+
+    <!-- Spinner Arrays -->
+    <string-array name="reading_status">
+        <item>Not Started</item>
+        <item>Currently Reading</item>
+        <item>Completed</item>
+    </string-array>
+
+    <string-array name="book_filter">
+        <item>All Books</item>
+        <item>Not Started</item>
+        <item>Currently Reading</item>
+        <item>Completed</item>
+    </string-array>
+
+    <string name="book_two_title">Pride and Prejudice</string>
+    <string name="book_two_author">Jane Austen</string>
+    <string name="book_two_status">Want to Read</string>
+    <string name="book_two_progress">Not started</string>
+
+    <string name="book_three_title">The Hobbit</string>
+    <string name="book_three_author">J. R. R. Tolkien</string>
+    <string name="book_three_status">Finished</string>
+    <string name="book_three_progress">310 / 310 pages</string>
+
+    <string name="txt_reading_status">READING STATUS</string>
+    <string name="txt_rating_heading">RATING</string>
+
+</resources>

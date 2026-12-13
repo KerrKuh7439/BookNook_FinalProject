@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="ivory">#F5F1E8</color>
+    <color name="deep_teal">#203D3D</color>
+    <color name="sage_green">#A1B8A9</color>
+    <color name="dark_sage">#527665</color>
+    <color name="muted_text">#71847B</color>
+    <color name="light_sage">#D5DDD4</color>
+    <color name="border_color">#C9D2C9</color>
+    <color name="delete_red">#A06A62</color>
+</resources>
